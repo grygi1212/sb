@@ -1,0 +1,5 @@
+name: TntCartStack
+version: 1.0
+main: pl.tntstack.TntCartStack
+api-version: '1.21'
+description: Stackowanie TNT minecartow do 16
